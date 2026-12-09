@@ -9,5 +9,3 @@ function processUserData(id, name) {
     throw new Error("Invalid input");
   }
 }
-
-const test = 'test';
